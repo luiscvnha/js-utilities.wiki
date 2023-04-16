@@ -2,8 +2,7 @@ These Promises have a `state`, `isPending`, `isFulfilled`, `isRejected` and `isS
 
 ## DeferredPromise
 
-A Promise that can be instantiated without any arguments.
-Is resolved or rejected using the `.resolve()` or `.reject()` methods respectively.
+A Promise that can be instantiated without any arguments and is resolved or rejected using the `.resolve()` or `.reject()` methods respectively.
 
 ```ts
 const dp = new DeferredPromise<number>();
@@ -17,8 +16,7 @@ dp.then((v) => { /* ... */ });
 
 ## ExecutablePromise
 
-A Promise that can be instantiated without any arguments.
-Is executed using the `.execute()` method.
+A Promise that can be instantiated without any arguments and is executed using the `.execute()` method.
 
 ```ts
 const ep = new ExecutablePromise<number>();
