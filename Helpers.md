@@ -17,3 +17,11 @@ Same as the `typeof` operator, but returns the class name if the value is an obj
 ## isClickOnScrollbar
 
 Checks if a MouseEvent was triggered by clicking on a scrollbar.
+
+## delayed
+
+```ts
+window.addEventListener("resize", delayed(() => {
+  // ...
+}, 500))
+```
