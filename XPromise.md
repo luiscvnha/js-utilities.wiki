@@ -7,9 +7,15 @@ A Promise that can be instantiated without any arguments and is resolved or reje
 ```ts
 const dp = new DeferredXPromise<number>();
 
+// ...
+
 dp.then((v) => { /* ... */ });
 
+// ...
+
 dp.resolve(42);
+
+// ...
 
 dp.then((v) => { /* ... */ });
 ```
@@ -21,11 +27,18 @@ A Promise that can be instantiated without any arguments and is executed using t
 ```ts
 const ep = new ExecutableXPromise<number>();
 
+// ...
+
 ep.then((v) => { /* ... */ });
 
+// ...
+
 ep.execute((resolve, reject) => {
+  // ...
   resolve(42);
 });
+
+// ...
 
 dp.then((v) => { /* ... */ });
 ```
