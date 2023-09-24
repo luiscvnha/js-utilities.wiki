@@ -1,4 +1,4 @@
-1. [Helpers](https://github.com/luiscvnha/js-utilities/wiki/1.-Helpers)
+1. [Helpers](1.-Helpers)
     1. [isNullish](https://github.com/luiscvnha/js-utilities/wiki/1.-Helpers#isnullish)
     2. [isNullishOrEmpty](https://github.com/luiscvnha/js-utilities/wiki/1.-Helpers#isnullishorempty)
     3. [isNullishOrWhitespace](https://github.com/luiscvnha/js-utilities/wiki/1.-Helpers#isnullishorwhitespace)
