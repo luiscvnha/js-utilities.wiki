@@ -1,0 +1,3 @@
+- no sparse lists
+- not passing an optional parameter is the same as passing `undefined`
+- same value zero
