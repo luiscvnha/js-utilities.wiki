@@ -1,5 +1,5 @@
 1. [Helpers](1.-Helpers)
-1. [XPromise](2.-XPromise)
+1. [XPromise](2.-XPromises)
 1. [List](3.-List)
 1. [Stack](4.-Stack)
 1. [Queue](5.-Queue)
