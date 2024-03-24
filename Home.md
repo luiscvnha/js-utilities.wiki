@@ -1,8 +1,1 @@
-1. [Helpers](1.-Helpers)
-1. [XPromises](2.-XPromises)
-1. [List](3.-List)
-1. [Stack](4.-Stack)
-1. [Queue](5.-Queue)
-1. [Lazy](6.-Lazy)
-1. [Compare](7.-Compare)
-1. [PropertyRetriever](8.-PropertyRetriever)
+.
